@@ -2,8 +2,6 @@
 **with OpenAI SDK**
 
 
-🌐 **See the Live Application**: [https://ai-job-resume-matcher.vercel.app/](https://ai-job-resume-matcher.vercel.app/)
-
 > **Land your next job with AI insight. Compare your resume with any job description and get actionable improvements instantly. Powered by advanced AI to help you stand out from the competition.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -232,33 +230,7 @@ Press `Cmd/Ctrl + /` to see all shortcuts:
 - Supabase account
 - OpenAI API key
 - SerpAPI key (optional)
-
-### Environment Variables
-
-**API Service (Railway):**
-```env
-OPENAI_API_KEY=sk-...
-OPENAI_MODEL=gpt-4.1-mini
-SERPAPI_KEY=your_serpapi_key
-NEXT_PUBLIC_SUPABASE_URL=https://[project].supabase.co
-SUPABASE_SERVICE_ROLE=eyJ...
-REDIS_PREFIX=jobmatcher
-```
-
-**Web Service (Vercel):**
-```env
-NEXT_PUBLIC_API_URL=https://api-production-xxxx.up.railway.app
-NEXT_PUBLIC_SUPABASE_URL=https://[project].supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJ...
-```
-
-### Local Development
-
-1. **Clone the repository**
-```bash
-   git clone https://github.com/derril-tech/ai-job-resume-matcher.git
-   cd ai-job-resume-matcher
-```
+---
 
 ## 🎯 Feature Highlights
 
@@ -389,10 +361,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 <div align="center">
 
-**⭐ Star this repo if you find it useful!**
-
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
-
-[Live App](https://ai-job-resume-matcher.vercel.app/) • [Report Bug](https://github.com/derril-tech/ai-job-resume-matcher/issues) • [Request Feature](https://github.com/derril-tech/ai-job-resume-matcher/issues)
 
 </div>
